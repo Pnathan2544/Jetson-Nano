@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local datasets, recordings, models, and generated artifacts
+data/
+*.mp4
+*.jpg
+*.pt
+*.onnx
+*.engine
+*.db
+*.db-shm
+*.db-wal
+*.csv
+vdo*_annotations.json
