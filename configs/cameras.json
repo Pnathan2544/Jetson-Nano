@@ -1,0 +1,72 @@
+{
+  "runtime": {
+    "parallel": false,
+    "display": false
+  },
+  "detector": {
+    "backend": "ultralytics",
+    "model_path": "yolov8n.pt",
+    "imgsz": 416,
+    "conf_threshold": 0.35,
+    "iou_threshold": 0.45
+  },
+  "tracker": {
+    "backend": "iou",
+    "iou_threshold": 0.25,
+    "max_missed": 5,
+    "min_hits": 1
+  },
+  "cameras": [
+    {
+      "camera_id":         "cam_01",
+      "jetson_id":         "nano_a",
+      "role":              "main_road",
+      "location_label":   "Main road outside building",
+      "width":             1920,
+      "height":            1080,
+      "input_fps_target":  10.0,
+      "detector_interval": 2,
+      "rtsp_url":          "",
+      "source":            "vdo1_20260519_194455_2min.mp4",
+      "annotation_file":   "vdo1_annotations.json",
+      "color_calib_tier":  0,
+      "color_calib_json":  null,
+      "speed_calibrated":  0,
+      "speed_calib_json":  null
+    },
+    {
+      "camera_id":         "cam_02",
+      "jetson_id":         "nano_a",
+      "role":              "entry",
+      "location_label":   "Building entry",
+      "width":             1920,
+      "height":            1080,
+      "input_fps_target":  10.0,
+      "detector_interval": 2,
+      "rtsp_url":          "",
+      "source":            "vdo2_20260519_194455_2min.mp4",
+      "annotation_file":   "vdo2_annotations.json",
+      "color_calib_tier":  0,
+      "color_calib_json":  null,
+      "speed_calibrated":  0,
+      "speed_calib_json":  null
+    },
+    {
+      "camera_id":         "cam_03",
+      "jetson_id":         "nano_b",
+      "role":              "side",
+      "location_label":   "Side view",
+      "width":             1920,
+      "height":            1080,
+      "input_fps_target":  10.0,
+      "detector_interval": 2,
+      "rtsp_url":          "",
+      "source":            "vdo3_20260519_194455_2min.mp4",
+      "annotation_file":   "vdo3_annotations.json",
+      "color_calib_tier":  0,
+      "color_calib_json":  null,
+      "speed_calibrated":  0,
+      "speed_calib_json":  null
+    }
+  ]
+}

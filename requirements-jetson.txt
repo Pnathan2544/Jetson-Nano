@@ -1,0 +1,6 @@
+# Jetson Nano / JetPack 4.6.1 runtime dependencies are installed from apt.
+# Do not pip install torch, torchvision, ultralytics, opencv-python, or onnxruntime here.
+#
+# Suggested apt packages on Jetson:
+#   sudo apt-get install -y python3-pip python3-numpy python3-opencv \
+#       python3-pycuda python3-libnvinfer libnvinfer-bin
